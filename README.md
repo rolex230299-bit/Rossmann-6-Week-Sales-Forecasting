@@ -56,3 +56,8 @@ LightGBM also beat the promotion-aware average in three earlier 6-week windows (
 - The target is sales revenue, not product units.
 - Results come from one retail chain in 2013 to 2015.
 - Forecasts assume promotions, holidays and opening days are known in advance.
+
+## 👤 Author
+Bimal Deep
+
+B.Tech — Materials Science & Engineering Indian Institute of Technology Kanpur
