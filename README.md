@@ -48,7 +48,7 @@ LightGBM also beat the promotion-aware average in three earlier 6-week windows (
 
 ## Dashboard
 
-![Dashboard](dashboard_overview.png)
+![Dashboard](dashboard_o<img width="1405" height="811" alt="Screenshot 2026-12-13 150330" src="https://github.com/user-attachments/assets/de65c13f-31d1-45f1-ac4e-2dfe58ea1b01" />
 
 ## Limitations
 
