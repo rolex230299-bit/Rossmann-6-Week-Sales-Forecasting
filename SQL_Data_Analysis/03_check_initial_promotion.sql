@@ -7,7 +7,7 @@ GROUP BY day_of_week, promo
 ORDER BY day_of_week, promo;
 
 
-*/====================================================================================================================
+/*====================================================================================================================
   Findings:-
  - Monday's lead comes largely from promotions. Without one, Monday averages 6,223, slightly below Friday's 6,344.
  - The uplift shrinks through the week. The model should capture how promotion and weekday work together.
