@@ -1,6 +1,5 @@
 -- Build clean tables from the files you imported in SSMS.
 -- First select your database in the SSMS toolbar dropdown.
--- If your store table is really named dbo.strore, change dbo.store below.
 
 DROP TABLE IF EXISTS dbo.sales, dbo.stores;
 
